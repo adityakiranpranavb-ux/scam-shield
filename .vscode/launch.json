@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Scam Shield AI (Chrome)",
+      "type": "pwa-chrome",
+      "request": "launch",
+      "url": "http://127.0.0.1:5501/index.html",
+      "webRoot": "${workspaceFolder}",
+      "preLaunchTask": "Start Scam Shield web server"
+    }
+  ]
+}
